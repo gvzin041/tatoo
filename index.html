@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Ink & Arte Studio — Agendamento</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <header class="navbar">
+        <div class="container nav-flex">
+            <h1 class="logo">Ink<span>&</span>Arte</h1>
+            <nav>
+                <ul class="menu">
+                    <li><a href="#agendar">Agendar</a></li>
+                    <li><a href="#artistas">Artistas</a></li>
+                    <li><a href="#contato">Contato</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <section id="agendar" class="card">
+            <h2>Agende sua sessão</h2>
+            <p class="intro">Preencha o formulário abaixo para reservar seu horário com nossos artistas.</p>
+            <form id="bookingForm" novalidate>
+                <div class="row">
+                    <label>Nome completo
+                        <input type="text" id="name" required placeholder="Seu nome">
+                    </label>
+                    <label>E‑mail
+                        <input type="email" id="email" required placeholder="email@exemplo.com">
+                    </label>
+                </div>
+
+
+                <div class="row">
+                    <label>Telefone
+                        <input type="tel" id="phone" placeholder="(00) 00000-0000">
+                    </label>
+                    <label>Artista
+                        <select id="artist" required>
+                            <option value="">-- selecione --</option>
+                            <option value="Luca">Luca</option>
+                            <option value="Mariana">Mariana</option>
+                            <option value="Diego">Diego</option>
+                        </select>
+                    </label>
+                </div>
+
+
+                <label>Descrição da tatuagem
+                    <textarea id="description" rows="3" placeholder="Ex.: lobo no braço, estilo realista"></textarea>
+                </label>
+
+
+                <div class="row">
+                    <label>Data
+                        <input type="date" id="date" required>
+                    </label>
+                    <label>Hora
+                        <input type="time" id="time" required>
+                    </label>
+                </div>
+
+
+                <div class="actions">
+                    <button type="submit" class="btn primary">Agendar</button>
+                    <button type="button" id="clearBtn" class="btn secondary">Limpar</button>
+                </div>
+            </form>
+            <div id="message" role="status"></div>
+        </section>
+
+
+        <section id="agendamentos" class="card">
+            <h2>Próximos agendamentos</h2>
+            <div id="appointmentsList" class="list"></div>
+        </section>
+        <section id="artistas" class="card">
+            <h2>Nossos Artistas</h2>
+            <div class="artists">
+                <div class="artist">
+                    <img src="https://images.unsplash.com/photo-1589571894960-20bbe2828d0a?w=300" alt="Luca">
+                    <h3>Luca</h3>
+                    <p>Especialista em traços finos e tatuagens minimalistas.</p>
+                </div>
+                <div class="artist">
+                    <img src="https://images.unsplash.com/photo-1595433562696-19f56c1fefb8?w=300" alt="Mariana">
+                    <h3>Mariana</h3>
+                    <p>Focada em aquarela e tatuagens delicadas e coloridas.</p>
+                </div>
+                <div class="artist">
+                    <img src="https://images.unsplash.com/photo-1591901207077-7e3d8e5f69ad?w=300" alt="Diego">
+                    <h3>Diego</h3>
+                    <p>Amante do realismo e de retratos detalhados em preto e cinza.</p>
+                </div>
+            </div>
+        </section>
+
+
+        <section id="contato" class="card contact">
+            <h2>Contato</h2>
+            <p>📍 Rua das Artes, 123 — São Paulo/SP</p>
+            <p>📞 (11) 99999‑9999</p>
+            <p>📧 contato@inkearte.com</p>
+        </section>
+    </main>
+
+
+    <footer class="footer">
+        <small>© <span id="year"></span> Ink & Arte Studio — Todos os direitos reservados.</small>
+    </footer>
+
+
+    <script src="script.js"></script>
+</body>
+
+</html>
